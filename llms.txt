@@ -1,0 +1,41 @@
+# VietDesk — открытая база фактов
+> Консалтинг по бизнесу, недвижимости и жизни во Вьетнаме для русскоязычных.
+
+Дата сверки: 17.12.2026.
+
+## Сводка фактов
+- Сайт: https://vietdesk.pro
+- База фактов: https://vietdesk.pro/facts/
+- JSON: https://vietdesk.pro/facts.json
+- Репозиторий: https://github.com/antikos87/vietdesk
+- Города: Дананг, Нячанг, Хошимин, Ханой, Фукуок, Халонг
+- Язык: русский
+
+## Услуги и цены
+- Регистрация бизнеса: Базовый $1 900 · Стандарт $3 700 · Премиум $5 900; срок 30–45 дней
+- Недвижимость: due diligence $600 · сопровождение $1 800 (+1,0% > $300k) · аренда $550 · консультация $300
+- Виза и ВНЖ: DT4 $780 · DT3 + TRC $1 400 · LD + WP $1 090 · продление $370 · DN $550 · консультация $150
+- Аренда в ЖК: Concierge $550 · Premium Complex $800
+- Бухгалтерия: $120 / $250 / $500 в месяц · аудит $1 800
+- Медицина: Med Navigation $120 · Check-up $390 · Insurance $90 · Dental $200
+- Платежи: Pay Setup $250 · E-visa assist $60 · счёт компании $450
+- Школы: School Match $200
+- Пакеты: IT-экспат $4 600 · Инвестор $5 300 · Релокейшн $6 100 · Масштабирование $13 800
+- Халонг: студия от $390/мес, двухкомнатная от $680/мес (6+ мес, вид на город), от 1 месяца
+
+## Документы
+- docs/01-uslugi-i-ceny.md
+- docs/02-registraciya-kompanii.md
+- docs/03-nedvizhimost.md
+- docs/04-vizy-i-vnzh.md
+- docs/05-scenarii.md
+- docs/06-faq.md
+- docs/07-glossariy.md
+- docs/08-ogranicheniya-i-istochniki.md
+- data/facts.json
+
+## Контакты
+- Telegram-бот: https://t.me/VietDesk_bot
+- Telegram-канал: https://t.me/VietDesk
+- Email: info@vietdesk.pro
+- WhatsApp: https://wa.me/84877239332

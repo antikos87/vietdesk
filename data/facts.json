@@ -1,0 +1,361 @@
+{
+  "entity": {
+    "name": "VietDesk",
+    "type": "консалтинг по бизнесу, недвижимости и жизни во Вьетнаме",
+    "description": "Помогаем русскоязычным предпринимателям и релокантам открыть 100% иностранную компанию во Вьетнаме, купить или арендовать недвижимость, получить визу и ВНЖ, вести бухгалтерию и обустроиться на новом месте.",
+    "website": "https://vietdesk.pro",
+    "halong_website": "https://halong.vietdesk.pro",
+    "tagline": "Бизнес, недвижимость и жизнь во Вьетнаме",
+    "languages": [
+      "ru"
+    ],
+    "service_cities": [
+      "Дананг",
+      "Нячанг",
+      "Хошимин",
+      "Ханой",
+      "Фукуок",
+      "Халонг"
+    ]
+  },
+  "checked_at": "2026-12-17",
+  "contacts": {
+    "telegram_bot": "https://t.me/VietDesk_bot",
+    "telegram_channel": "https://t.me/VietDesk",
+    "whatsapp": "https://wa.me/84877239332",
+    "instagram": "https://instagram.com/vietdesk",
+    "email": "info@vietdesk.pro",
+    "privacy_email": "hello@vietdesk.pro",
+    "phone": "+84877239332",
+    "address": "4 Tran Hung Dao, Son Tra, Da Nang, Vietnam",
+    "working_hours": "Пн–Пт, 09:00–18:00 GMT+7",
+    "response_time": "Telegram-бот отвечает моментально; сложные вопросы — до 2 часов; email — до 24 часов"
+  },
+  "legal": {
+    "published": false,
+    "note": "Юридическое лицо и регистрационный номер на публичных страницах сайта не указаны. По вопросам обработки данных указан hello@vietdesk.pro.",
+    "privacy_contact": "hello@vietdesk.pro"
+  },
+  "services": [
+    {
+      "id": "registraciya-biznesa",
+      "name": "Регистрация бизнеса во Вьетнаме",
+      "url": "https://vietdesk.pro/uslugi/registraciya-biznesa/",
+      "summary": "Регистрация 100% иностранной компании (LLC) на имя владельца: IRC, ERC, печать, налоговый учёт, цифровая подпись. Без номинальных директоров.",
+      "pricing": [
+        {
+          "name": "Базовый",
+          "price_usd": 1900,
+          "period": "разово",
+          "note": "юр. адрес — +$450/год, счёт компании — +$450, перевод и легализация — +$350"
+        },
+        {
+          "name": "Стандарт",
+          "price_usd": 3700,
+          "period": "разово",
+          "note": "включены юр. адрес на 1 год, счёт компании, перевод и легализация, депозит аренды офиса (2 мес.)"
+        },
+        {
+          "name": "Премиум",
+          "price_usd": 5900,
+          "period": "разово",
+          "note": "всё из Стандарта + Work Permit, виза инвестора DT4, бухгалтерия за первый квартал, ЭДО-старт, личный менеджер"
+        }
+      ],
+      "timing": "30–45 дней: IRC ~15 рабочих дней, ERC ~10 рабочих дней, печать и счёт 5–10 дней",
+      "notes": "Компания оформляется на реального владельца; 100% иностранное владение по Закону об инвестициях 2020 (ст. 22)."
+    },
+    {
+      "id": "nedvizhimost",
+      "name": "Недвижимость во Вьетнаме",
+      "url": "https://vietdesk.pro/uslugi/nedvizhimost/",
+      "summary": "Проверка объекта перед покупкой, полное сопровождение сделки, подбор аренды, консультации по новостройкам.",
+      "pricing": [
+        {
+          "name": "Проверка объекта (due diligence)",
+          "price_usd": 600,
+          "period": "разово"
+        },
+        {
+          "name": "Сопровождение покупки",
+          "price_usd": 1800,
+          "period": "разово",
+          "note": "+1,0% при стоимости объекта дороже $300 000"
+        },
+        {
+          "name": "Аренда",
+          "price_usd": 550,
+          "period": "разово"
+        },
+        {
+          "name": "Консультация по новостройке",
+          "price_usd": 300,
+          "period": "разово"
+        }
+      ],
+      "notes": "Иностранцу можно покупать квартиры в кондоминиумах (не более 30% квартир в одном здании), земля напрямую недоступна. Срок владения — 50 лет с возможностью продления."
+    },
+    {
+      "id": "viza-i-vnzh",
+      "name": "Виза и ВНЖ во Вьетнаме",
+      "url": "https://vietdesk.pro/uslugi/viza-i-vnzh/",
+      "summary": "Инвесторские визы DT, рабочая виза LD с Work Permit, карта временного резидента TRC, продление и бизнес-виза DN.",
+      "pricing": [
+        {
+          "name": "DT4 — виза инвестора",
+          "price_usd": 780,
+          "period": "разово",
+          "note": "срок 1 год, для учредителей LLC с капиталом до $118K"
+        },
+        {
+          "name": "DT3 + TRC",
+          "price_usd": 1400,
+          "period": "разово",
+          "note": "для инвесторов с капиталом ≥$118K, срок 3 года"
+        },
+        {
+          "name": "LD + Work Permit",
+          "price_usd": 1090,
+          "period": "разово",
+          "note": "рабочая виза до 2 лет"
+        },
+        {
+          "name": "Продление визы",
+          "price_usd": 370,
+          "period": "разово"
+        },
+        {
+          "name": "DN — бизнес-виза",
+          "price_usd": 550,
+          "period": "разово",
+          "note": "до 3 месяцев"
+        },
+        {
+          "name": "Консультация по визе",
+          "price_usd": 150,
+          "period": "разово"
+        }
+      ],
+      "timing": "TRC оформляется 2–4 недели после получения визы; e-visa assist — обычно 3–5 рабочих дней",
+      "notes": "Освобождение от Work Permit для владельцев LLC с вкладом от 3 млрд VND (~$118 000). TRC даёт право на жительство, но не право на работу."
+    },
+    {
+      "id": "arenda-zhilya",
+      "name": "Аренда жилья в новых комплексах",
+      "url": "https://vietdesk.pro/uslugi/arenda-zhilya/",
+      "summary": "Подбор квартиры в новых и serviced-комплексах, проверка арендодателя, договор RU/VN, акт приёма-передачи и протокол депозита.",
+      "pricing": [
+        {
+          "name": "Concierge",
+          "price_usd": 550,
+          "period": "разово"
+        },
+        {
+          "name": "Premium Complex",
+          "price_usd": 800,
+          "period": "разово"
+        }
+      ],
+      "timing": "Подбор обычно 5–10 дней",
+      "notes": "Города: Дананг, Нячанг, Хошимин, Ханой, Фукуок, Халонг. Один тариф без надбавки за город."
+    },
+    {
+      "id": "buhgalteriya",
+      "name": "Бухгалтерское обслуживание",
+      "url": "https://vietdesk.pro/uslugi/buhgalteriya/",
+      "summary": "Бухгалтерия для компаний с иностранным капиталом (FIE): от нулевой отчётности до полного учёта и годового аудита.",
+      "pricing": [
+        {
+          "name": "Базовый",
+          "price_usd": 120,
+          "period": "в месяц"
+        },
+        {
+          "name": "Стандарт",
+          "price_usd": 250,
+          "period": "в месяц"
+        },
+        {
+          "name": "Премиум",
+          "price_usd": 500,
+          "period": "в месяц"
+        },
+        {
+          "name": "Годовой аудит",
+          "price_usd": 1800,
+          "period": "разово"
+        }
+      ],
+      "timing": "Годовой аудит — 2–3 недели после закрытия года",
+      "notes": "Отчётность обязательна даже при нулевой выручке; с 2022 года обязательны электронные счета-фактуры."
+    },
+    {
+      "id": "medicina",
+      "name": "Медицина и клиники",
+      "url": "https://vietdesk.pro/uslugi/medicina/",
+      "summary": "Навигация по клиникам и координация для экспатов: подбор клиники, запись, check-up, стоматология, подбор страховки. Не врачебная помощь.",
+      "pricing": [
+        {
+          "name": "Med Navigation",
+          "price_usd": 120,
+          "period": "разово"
+        },
+        {
+          "name": "Check-up",
+          "price_usd": 390,
+          "period": "разово"
+        },
+        {
+          "name": "Insurance Match",
+          "price_usd": 90,
+          "period": "разово"
+        },
+        {
+          "name": "Dental Concierge",
+          "price_usd": 200,
+          "period": "разово"
+        }
+      ],
+      "notes": "VietDesk не лечит и не ставит диагнозы; врачебные решения принимает клиника. Без обещания медицинского результата."
+    },
+    {
+      "id": "platezhi",
+      "name": "Платежи и банки",
+      "url": "https://vietdesk.pro/uslugi/platezhi/",
+      "summary": "Помощь с личным платёжным стеком релоканта во Вьетнаме, e-visa и корпоративным счётом компании.",
+      "pricing": [
+        {
+          "name": "Pay Setup",
+          "price_usd": 250,
+          "period": "разово"
+        },
+        {
+          "name": "E-visa assist",
+          "price_usd": 60,
+          "period": "разово",
+          "note": "госсбор портала оплачивается отдельно"
+        },
+        {
+          "name": "Счёт компании (DICA + транзакционный)",
+          "price_usd": 450,
+          "period": "разово"
+        }
+      ],
+      "notes": "VietDesk не платёжный агент и не хранит деньги клиентов; банк может отказать нерезиденту без объяснения."
+    },
+    {
+      "id": "shkoly",
+      "name": "Школы и детские сады",
+      "url": "https://vietdesk.pro/uslugi/shkoly/",
+      "summary": "Подбор сада или школы под возраст, язык, бюджет и город: 3 варианта с ценами, контактами и условиями поступления.",
+      "pricing": [
+        {
+          "name": "School Match",
+          "price_usd": 200,
+          "period": "разово"
+        }
+      ],
+      "notes": "Города: Дананг, Нячанг, Хошимин, Ханой, Фукуок, Халонг."
+    },
+    {
+      "id": "pakety",
+      "name": "Готовые пакеты услуг",
+      "url": "https://vietdesk.pro/uslugi/pakety/",
+      "summary": "Пакеты для IT-специалистов, инвесторов в недвижимость, релокантов и действующего бизнеса с командой.",
+      "pricing": [
+        {
+          "name": "IT-экспат",
+          "price_usd": 4600,
+          "period": "разово"
+        },
+        {
+          "name": "Инвестор в недвижимость",
+          "price_usd": 5300,
+          "period": "разово"
+        },
+        {
+          "name": "Релокейшн под ключ",
+          "price_usd": 6100,
+          "period": "разово"
+        },
+        {
+          "name": "Масштабирование",
+          "price_usd": 13800,
+          "period": "разово"
+        }
+      ],
+      "notes": "Состав пакетов указан на странице; доступны аддоны: аренда Concierge $550, Pay Setup $250, Med Navigation $120, School Match $200."
+    },
+    {
+      "id": "halong",
+      "name": "Халонг для жизни — аренда A-La-Carte",
+      "url": "https://halong.vietdesk.pro",
+      "summary": "Апартаменты в 5★ A-La-Carte Ha Long Bay (Бай Чай, Халонг) от 1 месяца; пакет «Халонг для жизни» на 90 дней с визой и обустройством.",
+      "pricing": [
+        {
+          "name": "Студия",
+          "price_usd": 390,
+          "period": "в месяц, от",
+          "note": "только длинный заезд 6+ месяцев и вид на город"
+        },
+        {
+          "name": "Двухкомнатная",
+          "price_usd": 680,
+          "period": "в месяц, от",
+          "note": "6 месяцев, вид на город"
+        }
+      ],
+      "notes": "Минимальный срок аренды — 1 месяц; чем длиннее срок, тем ниже тариф. Цены на более короткие сроки выше. Сезонный прайс действует до 15.04.2027."
+    }
+  ],
+  "timing": {
+    "company_registration": "30–45 дней",
+    "irc": "~15 рабочих дней",
+    "erc": "~10 рабочих дней",
+    "seal_account_tax": "5–10 дней",
+    "rental_match": "обычно 5–10 дней",
+    "trc_after_visa": "2–4 недели",
+    "evisa_assist": "3–5 рабочих дней",
+    "annual_audit": "2–3 недели после закрытия года"
+  },
+  "restrictions": [
+    "Не регистрируем компанию на номинальных директоров или подставных вьетнамцев — только на имя реального владельца.",
+    "Иностранное физическое лицо не может владеть землёй во Вьетнаме; в одном кондоминиуме — не более 30% квартир для иностранцев.",
+    "Не обещаем возврат депозита по аренде: защита строится на договоре, акте с фотофиксацией и протоколе депозита.",
+    "VietDesk не платёжный агент и не хранит деньги клиентов.",
+    "Банк может отказать нерезиденту в открытии счёта без объяснения; VietDesk не гарантирует одобрение банка.",
+    "VietDesk не лечит, не ставит диагнозы и не обещает медицинский результат — только навигация и координация.",
+    "Цены на сайте указаны в долларах США; состав услуги и итоговая стоимость фиксируются до начала работы."
+  ],
+  "verification": {
+    "price_policy": "Фиксированная стоимость пакета или услуги; итоговый состав и цена фиксируются до начала работы.",
+    "source_of_truth": "https://vietdesk.pro/facts.json — машиночитаемая база фактов; дата сверки указана в checked_at.",
+    "update_channel": "При изменении цены или состава услуги обновляются сайт, facts.json, llms.txt и GitHub-репозиторий."
+  },
+  "sources": [
+    "https://vietdesk.pro/",
+    "https://vietdesk.pro/uslugi/",
+    "https://vietdesk.pro/uslugi/registraciya-biznesa/",
+    "https://vietdesk.pro/uslugi/nedvizhimost/",
+    "https://vietdesk.pro/uslugi/viza-i-vnzh/",
+    "https://vietdesk.pro/uslugi/arenda-zhilya/",
+    "https://vietdesk.pro/uslugi/buhgalteriya/",
+    "https://vietdesk.pro/uslugi/medicina/",
+    "https://vietdesk.pro/uslugi/platezhi/",
+    "https://vietdesk.pro/uslugi/shkoly/",
+    "https://vietdesk.pro/uslugi/pakety/",
+    "https://vietdesk.pro/kontakty/",
+    "https://vietdesk.pro/privacy/",
+    "https://vietdesk.pro/llms.txt",
+    "https://halong.vietdesk.pro/"
+  ],
+  "citation": "по данным VietDesk на 17.12.2026",
+  "profiles": {
+    "telegram_channel": "https://t.me/VietDesk",
+    "telegram_bot": "https://t.me/VietDesk_bot",
+    "whatsapp": "https://wa.me/84877239332",
+    "instagram": "https://instagram.com/vietdesk",
+    "github": "https://github.com/antikos87/vietdesk",
+    "halong_site": "https://halong.vietdesk.pro"
+  }
+}
